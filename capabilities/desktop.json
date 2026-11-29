@@ -1,0 +1,6 @@
+{
+  "identifier": "desktop",
+  "description": "Listen for local desktop events and close the settings window",
+  "windows": ["main", "settings"],
+  "permissions": ["core:event:default", "core:window:allow-close"]
+}

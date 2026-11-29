@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Clack Clack Rust Recovery",
+  "version": "0.2.35",
+  "identifier": "io.clack.recovery.rust",
+  "build": {
+    "frontendDist": "./frontend"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Clack Clack · Rust Recovery",
+        "url": "index.html",
+        "width": 564,
+        "height": 480,
+        "resizable": false,
+        "decorations": false,
+        "transparent": true,
+        "shadow": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "focus": false,
+        "focusable": false,
+        "visible": false,
+        "backgroundColor": "#00000000",
+        "backgroundThrottling": "disabled",
+        "additionalBrowserArgs": "--autoplay-policy=no-user-gesture-required"
+      },
+      {
+        "label": "settings",
+        "title": "Clack Clack 设置",
+        "url": "settings.html",
+        "create": false,
+        "width": 780,
+        "height": 625,
+        "minWidth": 650,
+        "minHeight": 490,
+        "center": true,
+        "additionalBrowserArgs": "--autoplay-policy=no-user-gesture-required"
+      }
+    ],
+    "security": {
+      "capabilities": ["desktop"]
+    }
+  },
+  "bundle": {
+    "active": false,
+    "icon": ["icons/icon.ico"]
+  }
+}
